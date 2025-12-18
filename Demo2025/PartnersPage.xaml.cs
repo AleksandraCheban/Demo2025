@@ -19,6 +19,7 @@ namespace Demo2025
             LoadPartners();
         }
 
+
         private void LoadPartners()
         {
             try
